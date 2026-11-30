@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.key
+.DS_Store
+# outputs written when you run analyze.py inside a data folder
+data/**/results_*
+data/**/curves_*
+nothink*/

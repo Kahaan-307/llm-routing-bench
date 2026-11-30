@@ -1,0 +1,11 @@
+openai
+datasets
+numpy
+pandas
+scikit-learn
+matplotlib
+tabulate
+sentence-transformers      # embed_lr router
+# optional:
+# anthropic                # only if FRONTIER_PROVIDER = "anthropic"
+# routellm litellm         # packaged routers (ext_packaged.py)
