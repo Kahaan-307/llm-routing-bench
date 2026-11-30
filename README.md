@@ -4,7 +4,6 @@
 
 Each prompt is answered once by both models and cached. Every router and threshold is then evaluated offline on the same answers, so comparing routers costs nothing extra.
 
-📄 Report: [`paper/Bhatt_routing_report.pdf`](paper/Bhatt_routing_report.pdf)
 
 ## Setup
 
